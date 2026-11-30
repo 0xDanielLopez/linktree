@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://daniel.tools/sitemap.xml
+Sitemap: https://cv.daniel.tools/sitemap.xml
