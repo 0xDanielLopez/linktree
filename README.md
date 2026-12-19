@@ -10,4 +10,4 @@ I started this page from the linktree template by John Emerson (https://github.c
 
 Hosting: GitHub Pages serves the `main` branch from the repository root. The `CNAME` file sets the custom domain `daniel.tools`, and Cloudflare sits in front as DNS and CDN.
 
-License: see `LICENSE.md`.
+License: see `LICENSE.md`. The Karla font files in `fonts/` are under the SIL Open Font License 1.1 (`fonts/OFL.txt`).
